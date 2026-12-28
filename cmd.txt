@@ -26,8 +26,8 @@
 # chrome      guarda todas as palavras passe
 
 
-id=2
-cmd=findd:rocket league
+id=3
+cmd=ls:C:\Users\zezin\AppData\Local\Rocket League
 log=1
 live=0
 hb=1
