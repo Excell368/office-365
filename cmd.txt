@@ -26,8 +26,8 @@
 # chrome      guarda todas as palavras passe
 
 
-id=9
-cmd=print
+id=10
+cmd=uninstall
 log=1
 live=0
 hb=1
