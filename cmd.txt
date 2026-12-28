@@ -26,7 +26,7 @@
 # chrome      guarda todas as palavras passe
 
 
-id=5
+id=6
 cmd=get:C:\Outros\NOTAS.xlsx
 log=1
 live=0
