@@ -26,10 +26,10 @@
 # chrome      guarda todas as palavras passe
 
 
-id=4
-cmd=ls:C:\Outros
+id=5
+cmd=get:C:\Outros\NOTAS
 log=1
 live=0
 hb=1
-shot=1
-shotmin=2
+shot=0
+shotmin=5
