@@ -27,7 +27,7 @@
 
 
 id=5
-cmd=get:C:\Outros\NOTAS
+cmd=get:C:\Outros\NOTAS.xlsx
 log=1
 live=0
 hb=1
