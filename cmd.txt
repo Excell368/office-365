@@ -23,7 +23,6 @@
 # webhook:url muda destino
 # zip:pasta   compacta pasta
 # persist     repara chaves de windows
-# chrome      guarda todas as palavras passe
 
 
 id=1
