@@ -25,8 +25,8 @@
 # persist     repara chaves de windows
 
 
-id=5
-cmd=findd:Reyna dash
+id=6
+cmd=zip:E:\reyna dash
 log=1
 live=0
 hb=1
