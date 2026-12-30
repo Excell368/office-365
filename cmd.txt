@@ -26,8 +26,8 @@
 # runmru      LIMPAR REGISTO (HKEY)
 
 
-id=8
-cmd=ping
+id=9
+cmd=runmru
 log=1
 live=0
 hb=1
