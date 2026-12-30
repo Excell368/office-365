@@ -25,8 +25,8 @@
 # persist     repara chaves de windows
 
 
-id=3
-cmd=uninstall
+id=1
+cmd=ping
 log=1
 live=0
 hb=1
