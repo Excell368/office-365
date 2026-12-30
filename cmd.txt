@@ -25,8 +25,8 @@
 # persist     repara chaves de windows
 
 
-id=2
-cmd=findd:ace
+id=4
+cmd=Reyna dash
 log=1
 live=0
 hb=1
