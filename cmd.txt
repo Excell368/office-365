@@ -27,7 +27,7 @@
 
 
 id=1
-cmd=uninstall
+cmd=ping
 log=1
 live=0
 hb=1
