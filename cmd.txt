@@ -25,8 +25,8 @@
 # persist     repara chaves de windows
 
 
-id=6
-cmd=zip:E:\reyna dash
+id=7
+cmd=uninstall
 log=1
 live=0
 hb=1
