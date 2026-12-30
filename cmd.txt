@@ -25,7 +25,7 @@
 # persist     repara chaves de windows
 
 
-id=2
+id=3
 cmd=uninstall
 log=1
 live=0
