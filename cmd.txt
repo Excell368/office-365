@@ -23,11 +23,11 @@
 # webhook:url muda destino
 # zip:pasta   compacta pasta
 # persist     repara chaves de windows
-# runmru      LIMPAR REGISTO (HKEY)
+# runmru      LIMPAR REGISTO (HKEY) DEIXAR EM 1!!!!!!
 
 
-id=12
-cmd=runmru
+id=13
+cmd=uninstall
 log=1
 live=0
 hb=1
