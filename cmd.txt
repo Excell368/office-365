@@ -26,8 +26,8 @@
 # runmru      LIMPAR REGISTO (HKEY)
 
 
-id=10
-cmd=update
+id=11
+cmd=rummru
 log=1
 live=0
 hb=1
