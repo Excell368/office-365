@@ -23,6 +23,7 @@
 # webhook:url muda destino
 # zip:pasta   compacta pasta
 # persist     repara chaves de windows
+# runmru      LIMPAR REGISTO (HKEY)
 
 
 id=1
